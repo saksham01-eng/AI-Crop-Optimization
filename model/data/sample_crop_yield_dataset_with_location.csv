@@ -1,0 +1,101 @@
+soil_type,rainfall_mm,fertilizer_kg_per_ha,temperature_c,crop,yield_quintals_per_acre,location
+Sandy,494,35,19,Wheat,18.54,Maharashtra
+Clay,444,36,23,Wheat,17.03,Karnataka
+Sandy,421,38,28,Maize,13.2,Haryana
+Sandy,1060,61,29,Paddy,24.84,Punjab
+Sandy,711,41,22,Wheat,19.21,Tamil Nadu
+Silty,579,20,27,Maize,13.24,Haryana
+Sandy,1120,42,26,Paddy,22.02,Madhya Pradesh
+Clay,695,36,24,Wheat,16.74,Madhya Pradesh
+Loamy,402,34,22,Wheat,15.3,Andhra Pradesh
+Loamy,434,40,18,Wheat,17.34,Andhra Pradesh
+Clay,571,21,23,Maize,14.31,Maharashtra
+Loamy,339,30,30,Maize,11.26,Uttar Pradesh
+Clay,867,63,28,Sugarcane,27.46,Haryana
+Silty,882,67,27,Paddy,24.69,Madhya Pradesh
+Loamy,685,32,26,Maize,13.96,Madhya Pradesh
+Sandy,656,36,25,Wheat,17.79,Punjab
+Silty,480,40,20,Wheat,17.6,Andhra Pradesh
+Sandy,437,41,23,Wheat,19.01,Haryana
+Clay,723,63,27,Sugarcane,27.21,Bihar
+Loamy,1123,51,31,Paddy,25.6,Karnataka
+Sandy,1117,78,22,Sugarcane,30.11,Karnataka
+Sandy,414,60,23,Maize,18.2,Uttar Pradesh
+Clay,653,31,18,Wheat,18.68,Uttar Pradesh
+Silty,667,50,28,Maize,15.39,Tamil Nadu
+Loamy,1160,74,28,Paddy,26.46,Rajasthan
+Sandy,471,51,29,Maize,14.6,Andhra Pradesh
+Sandy,1147,56,27,Paddy,25.39,Uttar Pradesh
+Loamy,907,60,25,Sugarcane,27.69,Maharashtra
+Sandy,310,29,28,Maize,14.43,Uttar Pradesh
+Sandy,493,31,18,Wheat,18.42,Uttar Pradesh
+Silty,841,53,31,Paddy,22.26,Haryana
+Sandy,374,39,27,Maize,14.46,Andhra Pradesh
+Sandy,306,44,28,Maize,16.18,Andhra Pradesh
+Sandy,673,42,27,Maize,15.88,Tamil Nadu
+Clay,636,21,24,Maize,11.99,Andhra Pradesh
+Loamy,1070,79,28,Paddy,27.37,Andhra Pradesh
+Loamy,666,48,30,Maize,18.2,Punjab
+Clay,636,102,23,Sugarcane,30.26,Haryana
+Sandy,838,42,27,Paddy,22.68,Maharashtra
+Sandy,1153,76,27,Paddy,28.13,Rajasthan
+Silty,362,51,24,Maize,14.41,Madhya Pradesh
+Clay,424,47,30,Maize,17.18,Haryana
+Clay,592,57,24,Wheat,19.29,Bihar
+Loamy,1071,105,22,Sugarcane,33.59,Madhya Pradesh
+Sandy,995,52,29,Paddy,23.53,Andhra Pradesh
+Sandy,657,61,26,Sugarcane,26.26,Haryana
+Silty,790,66,28,Sugarcane,28.74,Uttar Pradesh
+Clay,544,23,28,Maize,15.4,Tamil Nadu
+Sandy,580,48,24,Maize,16.55,Punjab
+Clay,996,83,28,Sugarcane,32.88,Tamil Nadu
+Loamy,1108,49,28,Paddy,25.16,Maharashtra
+Sandy,671,68,20,Wheat,21.27,Madhya Pradesh
+Loamy,650,29,26,Maize,14.17,Punjab
+Sandy,765,51,21,Wheat,19.03,Madhya Pradesh
+Clay,355,57,29,Maize,14.34,Punjab
+Loamy,1049,76,24,Sugarcane,31.13,Bihar
+Loamy,1168,96,27,Sugarcane,35.53,Karnataka
+Sandy,726,47,23,Wheat,19.55,Bihar
+Clay,863,61,26,Paddy,24.33,Haryana
+Silty,997,45,25,Paddy,21.34,Karnataka
+Loamy,549,37,18,Wheat,19.38,Punjab
+Sandy,765,42,25,Wheat,19.11,Andhra Pradesh
+Clay,864,49,31,Paddy,23.2,Andhra Pradesh
+Loamy,1044,95,20,Sugarcane,32.73,Haryana
+Silty,779,31,21,Wheat,18.3,Rajasthan
+Sandy,342,26,30,Maize,13.87,Andhra Pradesh
+Silty,1200,74,26,Paddy,27.91,Haryana
+Loamy,551,42,29,Maize,16.27,Rajasthan
+Silty,941,90,30,Sugarcane,34.01,Karnataka
+Sandy,497,54,22,Maize,18.08,Karnataka
+Sandy,1115,64,28,Paddy,24.86,Maharashtra
+Sandy,574,42,27,Maize,17.12,Madhya Pradesh
+Silty,1196,95,26,Sugarcane,32.6,Bihar
+Sandy,783,72,26,Sugarcane,29.88,Karnataka
+Sandy,587,68,21,Wheat,19.77,Haryana
+Sandy,850,86,20,Sugarcane,33.19,Rajasthan
+Loamy,993,48,31,Paddy,23.96,Haryana
+Clay,910,52,25,Paddy,21.55,Maharashtra
+Loamy,835,68,29,Sugarcane,30.99,Andhra Pradesh
+Silty,477,50,22,Maize,15.34,Rajasthan
+Sandy,418,31,26,Maize,13.28,Andhra Pradesh
+Silty,1009,87,28,Sugarcane,32.98,Haryana
+Sandy,896,104,27,Sugarcane,33.88,Bihar
+Silty,966,78,21,Sugarcane,29.37,Haryana
+Sandy,449,54,24,Maize,14.51,Andhra Pradesh
+Silty,783,116,29,Sugarcane,35.78,Punjab
+Loamy,1188,95,20,Sugarcane,34.26,Tamil Nadu
+Silty,381,30,30,Maize,12.12,Karnataka
+Clay,785,35,22,Wheat,18.0,Rajasthan
+Sandy,891,50,26,Paddy,23.96,Uttar Pradesh
+Clay,1120,68,29,Sugarcane,32.32,Bihar
+Silty,848,46,27,Paddy,21.07,Bihar
+Clay,601,27,28,Maize,14.05,Bihar
+Sandy,1183,73,28,Paddy,27.3,Uttar Pradesh
+Sandy,407,58,21,Wheat,20.67,Haryana
+Sandy,436,53,21,Wheat,20.66,Punjab
+Sandy,1005,72,27,Paddy,27.0,Andhra Pradesh
+Sandy,1089,73,30,Paddy,25.49,Andhra Pradesh
+Silty,500,55,25,Maize,17.31,Uttar Pradesh
+Sandy,1181,44,27,Paddy,25.11,Haryana
